@@ -1,8 +1,8 @@
 **IMPORTANT: The system to be built MUST be behind the NAT-ed firewall during entire installation, in order to exclude possibilities of hack-ins through the default accounts.**
 
-Download the latest NGNMS code by cloning the git repository.
+Download the latest NGNMS code by cloning the git repository if you want to install everything from source code.
 
-For your convenience, we also have ISO Live CD of the workstation and VMWare OVA images of the server installations of NGNMS - at the time of writing of this document this is NGNMS 3.5 and it is published on SourceForge:
+For your convenience, we also have ISO Live CD of the workstation and VMWare OVA images of the server installations of NGNMS - at the time of writing of this document this is NGNMS 3.5 and files are published on SourceForge:
 https://sourceforge.net/projects/ngnms/
 
 Configure your hardware per requirements above and complete the installation of OS.
