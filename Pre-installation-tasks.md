@@ -5,8 +5,8 @@ Download the latest NGNMS code by cloning the git repository.
 For your convenience, we also have ISO Live CD of the workstation and VMWare OVA images of the server installations of NGNMS - at the time of writing of this document this is NGNMS 3.5 and it is published on SourceForge:
 https://sourceforge.net/projects/ngnms/
 
-Configure your hardware per requirements above and complete the installation of OS from LiveCD.
-Login as ngnms user (password: optoss) and customize your desktop, screen size, etc.
+Configure your hardware per requirements above and complete the installation of OS.
+In case if using our virtual appliance, login as **ngnms** user (password: **optoss**) and customize your session, screen size, etc.
 
 **SET THE TIME ZONE TO UTC or LONDON.** We expect the clock to be on GMT, in order to correctly display multi time-zone events. The system will work in your local timezone still, but you will quickly become confused if some of your network and server equipment is not set to the same local timezone. On contrary, if all equipment is in the same timezone as your NGNMS, things will work just fine.
 
