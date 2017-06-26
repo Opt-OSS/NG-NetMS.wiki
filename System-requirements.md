@@ -1,5 +1,7 @@
 ### Stand alone production workstation
 
+***
+
 **Processor:** 2.0 gigahertz (GHz) or faster with 4 cores or more
 
 **RAM:** 4 gigabyte (GB) or better
