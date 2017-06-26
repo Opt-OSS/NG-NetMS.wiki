@@ -21,4 +21,5 @@ NG-NetMS is precise, quick and efficient. It collects most complete information 
 We successfully used NG-NetMS for delivery of network assessment services for our customers worldwide for many years. And now we want to share this unique and fully functional tool with community. It is not capped in terms of performance or number of nodes. The only limit is the hardware you deploy it on. 
 
 We commit to keep NG-NetMS in Open Source domain.
-_NG-NetMS is Open Source. All of our code is under GPLv3 license and it will stay this way. Some parts we borrowed use Apache licenses per their respective licensing agreements as furnished by respective license owners._
+
+_All of our code is under GPLv3 license and it will stay this way. Some parts we borrowed use Apache licenses per their respective licensing agreements as furnished by respective license owners._
