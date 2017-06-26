@@ -1,12 +1,12 @@
 # Welcome to the NG-NetMS wiki!
 
-**NG-NetMS was developed by network engineers for network engineers!**
+## NG-NetMS was developed by network engineers for network engineers!
 
 We successfully used NG-NetMS for delivery of network assessment services worldwide. 
 We could deliver our projects quickly, for a fraction of the cost. 
 We can do this faster and better with NG-NetMS, and we hope that you will do too!
 
-## Now, let me answer the question why we shared our toolkit with community: 
+### Now, let me answer the question why we shared our toolkit with community: 
 We want to give you full visibility into amazing and chaotic world of your network and IT infrastructures.
 - You will see your network as it really is,
 - Uncover hidden or lost assets,
