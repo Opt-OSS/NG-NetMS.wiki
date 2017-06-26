@@ -1,4 +1,4 @@
-### Why to pay tens of thousands $$$ for your network management software?
+# Why to pay tens of thousands $$$ for your network management software?
 
 ## Get visibility into your networks and complex processes inside with NG-NetMS now!
 
