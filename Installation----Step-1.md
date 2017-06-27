@@ -9,9 +9,7 @@ Quickest way to get PGSQL is to use apt-get utility.
 
 In order to install and configure a cluster of PGSQL servers, follow the original documentation on http://postgresql.org
 
-To start, stop or restart PSQL use the 
-
-`/etc/init.d/postgresql script:`
+To start, stop or restart PSQL use the /etc/init.d/postgresql script:
 
 `# /etc/init.d/postgresql start`
 
