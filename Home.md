@@ -23,7 +23,9 @@ P.S. We remain committed to support you via Wiki and Discussion sections of this
 
 [About NG-NetMS](https://github.com/opt-oss/NG-NetMS/wiki/About)
 
-[System requirements](https://github.com/opt-oss/NG-NetMS/wiki/System-requirements)
+[System Requirements](https://github.com/opt-oss/NG-NetMS/wiki/System-requirements)
+
+[Software Requirements](https://github.com/opt-oss/NG-NetMS/wiki/Software-Requirements)
 
 [Pre Installation Tasks](https://github.com/opt-oss/NG-NetMS/wiki/Pre-installation-tasks)
 
