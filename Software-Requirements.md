@@ -15,6 +15,6 @@
 **SCAN Utilities:** masscan, nmap
 
 **Optional:**
-Docker 17.03.1-ce or latest.
+Docker 17.03.1-ce or latest
 
 **Note: Follow step-by-step install guide for correct installation and configuration of your dependencies.**
