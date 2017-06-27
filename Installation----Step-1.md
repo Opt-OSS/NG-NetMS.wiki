@@ -1,16 +1,19 @@
 # Install and configure your DB server or cluster of DB servers.
 
 ## Ubuntu
+Quickest way to get PGSQL is to use apt-get unility.
 
 `sudo apt-get update`
+
 `sudo apt-get install postgresql postgresql-contrib`
 
 In order to install and configure a cluster of PGSQL servers, follow the original documentation on http://postgresql.org
 
 To start, stop or restart PSQL use the 
-`/etc/init.d/postgresql script:`
-`# /etc/init.d/postgresql start`
-`user@snf-30974:/etc/init.d$ sudo ./postgresql start`
+
+`/etc/init.d/postgresql script:
+# /etc/init.d/postgresql start
+user@snf-30974:/etc/init.d$ sudo ./postgresql start`
 
 Verify PSQL operation with:
 postgresql status
