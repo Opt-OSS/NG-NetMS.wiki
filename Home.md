@@ -15,7 +15,8 @@ We want to give you full visibility into amazing and chaotic world of your netwo
 - Calm your "network seas" (you will know what this means after you try NG-NetMS) ;-)
 
 Bon voyage!
-Opt/Net team
+
+*Opt/Net Team*
 
 P.S. We remain committed to support you via Wiki and Discussion sections of this site.
 
@@ -31,4 +32,4 @@ P.S. We remain committed to support you via Wiki and Discussion sections of this
 
 [Installation - Step 1](https://github.com/opt-oss/NG-NetMS/wiki/Installation----Step-1)
 
-[Installation Step 2](https://github.com/opt-oss/NG-NetMS/wiki/Installation----Step-2)
+[Installation - Step 2](https://github.com/opt-oss/NG-NetMS/wiki/Installation----Step-2)
