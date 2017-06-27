@@ -4,12 +4,12 @@ Centos6 are likely to work but not supported.
 Please, see Docker installation variants if you want to run NG-NetMS on not supported systems.
  
 **Database:** PostgreSQL 9.5
-**Interpreter languages:** Perl 5.18, PHP 5.3+
+**Interpreter languages:** Perl 5.16, PHP 5.3+
 **Web Server:** Apache, Nginx etc.
 **SNMP:** snmp snmp-mibs-downloader snmpd
 **SCAN Utilities:** masscan, nmap
 
 **Optional:**
-Docker 17 or latest.
+Docker 17.03.1-ce or latest.
 
 **Note: Follow step-by-step install guide for correct installation and configuration of your dependencies.**
