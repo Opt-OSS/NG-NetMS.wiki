@@ -2,9 +2,10 @@ Create system account '**ngnms**' as **root**.
 
 On new installs you may have already created your **ngnms** user during OS installation. If done so, skip to verification step at the end of this section (before Installation Step 3)
 
-user@host:~$ useradd -m ngnms
+`user@host:~$ useradd -m ngnms`
+
 or
-useradd -m ngnms -s /bin/bash      ( ← use bash for real user accounts )
+`useradd -m ngnms -s /bin/bash`      ( ← use bash for real user accounts )
 
 If you want to use password based authentication do:
 
@@ -17,6 +18,7 @@ For certificate based authentication, add your public key to the **/home/ngnms/.
 In this case you can do without password, but we recommend to add passphrase to your certificates during creation for added security.
 
 Example:
+
     cd /home/ngnms
     mkdir .ssh
     cp /home/centos/.ssh/authorized_keys /home/ngnms/.ssh/authorized_keys
