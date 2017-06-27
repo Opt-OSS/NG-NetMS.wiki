@@ -18,7 +18,7 @@ Bon voyage!
 
 *Opt/Net Team*
 
-P.S. We remain committed to support you via Wiki and Discussion sections of this site.
+P.S. We remain committed to support you via Wiki and Issues sections of this site.
 
 ## Content
 
