@@ -13,7 +13,7 @@ To start, stop or restart PGSQL use the /etc/init.d/postgresql script:
 
 `# /etc/init.d/postgresql start`
 
-`user@snf-30974:/etc/init.d$ sudo ./postgresql start`
+`user@host:/etc/init.d$ sudo ./postgresql start`
 
 Verify PGSQL operation with:
 
@@ -67,7 +67,8 @@ Configure proper authentication for network and local connections in /var/lib/pg
     #host    replication     postgres        ::1/128                 ident
 
 
-Tune Postgresql performance /etc/postgresql/9.5/main/postgresql.conf
+Tune Postgresql performance by editing in /etc/postgresql/9.5/main/postgresql.conf:
+
     synchronous_commit = off
     shared_buffers = 128MB
     wal_buffers = 1024kB
