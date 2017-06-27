@@ -46,5 +46,42 @@ Check your work:
 `psql --version`
 
 
+## Once DB is up and running
+
+continue with recommended DB configuration and tuning as follows:
+
+Configure proper authentication for network and local connections in /var/lib/pgsql/9.5/data/pg_hba.conf:
+
+    # TYPE  DATABASE        USER            ADDRESS                 METHOD
+    # "local" is for Unix domain socket connections only
+    local   all             all                                     password
+    # IPv4 local connections:
+    host    all             all             127.0.0.1/32            md5
+    # IPv6 local connections:
+    host    all             all             ::1/128                 md5
+
+    # Allow replication connections from localhost, by a user with the
+    # replication privilege.
+    #local   replication     postgres                                peer
+    #host    replication     postgres        127.0.0.1/32            ident
+    #host    replication     postgres        ::1/128                 ident
+
+
+Tune Postgresql performance /etc/postgresql/9.5/main/postgresql.conf
+    synchronous_commit = off
+    shared_buffers = 128MB
+    wal_buffers = 1024kB
+    wal_writer_delay = 1000ms
+    autovacuum = on
+    autovacuum_max_workers = 3
+    autovacuum_naptime = 10min
+    autovacuum_vacuum_threshold = 1000
+    autovacuum_analyze_threshold = 500
+
+Restart postgres or reboot the system now to verify the PSQL start automatically with new settings.
+Check the PSQL logs at /var/lib/pgsql/9.5/data/pg_log
+
+
+
 
 
