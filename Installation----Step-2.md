@@ -27,15 +27,16 @@ Example:
 
 Now add all system and privileged users to sudoers list:
 
-usermod -a -G sudo ngnms
-usermod -a -G sudo ….  (as desired or necessary)
+`usermod -a -G sudo ngnms`
 
 *OPTIONAL:*
-Make bash (v.2) a default shell for user 'ngnms'  (OPTIONAL FOR DEV SYSTEMS ONLY).
-sudo vipw
+Make bash (v.2) a default shell for user 'ngnms'  (OPTIONAL FOR DEV AND TEST SYSTEMS ONLY).
+
+`sudo vipw`
 
 **NOTE: DO NOT MAKE BASH DEFAULT SHELL FOR NGNMS SYSTEM USER ON PRODUCTION SERVERS DUE TO SECURITY CONCERNS!**
 
 TO VERIFY:
-groups ngnms
-sudo -l
+
+    groups ngnms
+    sudo -l
