@@ -1,8 +1,8 @@
 **Operating systems:** Ubuntu 14.04.1 LT or latest in 14.04 train. Centos7 or latest.
 
-_WARNING: Ubuntu 16.01 LT and later are not supported as standalone installation. _
-_Centos6 are likely to work but not supported._
-_Please, see Docker installation variants if you want to run NG-NetMS on not supported systems._
+*WARNING: Ubuntu 16.01 LT and later are not supported as standalone installation.*
+*Centos6 are likely to work but not supported.*
+*Please, see Docker installation variants if you want to run NG-NetMS on not supported systems.*
  
 **Database:** PostgreSQL 9.5
 
