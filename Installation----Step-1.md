@@ -79,8 +79,9 @@ Tune Postgresql performance by editing in /etc/postgresql/9.5/main/postgresql.co
     autovacuum_vacuum_threshold = 1000
     autovacuum_analyze_threshold = 500
 
-Restart postgres or reboot the system now to verify the PSQL start automatically with new settings.
-Check the PSQL logs at /var/lib/pgsql/9.5/data/pg_log
+Restart postgres or reboot the system now to verify the PGSQL start automatically with new settings.
+
+In order to check the PGSQL logs look at /var/lib/pgsql/9.5/data/pg_log
 
 
 
