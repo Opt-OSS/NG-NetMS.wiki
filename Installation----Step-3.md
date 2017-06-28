@@ -29,13 +29,14 @@ A) - test if firewall is open with telnet
     Connected to localhost.
     Escape character is '^]'.
 
-....hit Enter once or twice, the caret should move to another line if connection successful... until you see this.
+....hit Enter once or twice, the caret should move to another line if connection was successful... until you see this.
 
 `Connection closed by foreign host.`
-In this case your firewall permits connection and DB is accepting connections.
+
+In this case your firewall permits connections and DB is accepting connections.
 
 B) - test authentication with postgresql client used in your setup. 
-Below is an example when authentication is configured incorrectly. 
+Below is an example when authentication is configured **incorrectly**. 
 
     [user@host]$ psql --host localhost --port 5432 --user ngnms --password {your password here} -d ngnms
     Password for user ngnms:
