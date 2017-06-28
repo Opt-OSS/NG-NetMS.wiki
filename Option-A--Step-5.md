@@ -1,4 +1,5 @@
-In case if you install on dedicated real or virtual server, you must have installed and configured Web Sever of your choice. This is how you may install apache2 on Ubuntu, for example. 
+**In case if you install on dedicated real or virtual server**, you must have installed and configured Web Sever of your choice. 
+This is how you may install apache2 on Ubuntu, for example. 
 Installation steps might vary for your chosen OS or local configuration.
 
 `Sudo apt-get install apache2`
