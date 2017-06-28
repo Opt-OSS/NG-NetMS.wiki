@@ -13,7 +13,7 @@ Easiest option of all is do this:
 
 It will create the user with password and rights to create DBs. If DB admin and ngnms roles are to be shared, add superuser role to the new user as well.
 
-or alternatively you can do this from psql client as postgres superuser:
+Or alternatively you can do this from psql client as postgres superuser:
 
     $ psql
     CREATE USER ngnms CREATEDB;
