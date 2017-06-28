@@ -2,7 +2,7 @@
 This is how you may install apache2 on Ubuntu, for example. 
 Installation steps might vary for your chosen OS or local configuration.
 
-`Sudo apt-get install apache2`
+`sudo apt-get install apache2`
 
 Also, you will need PHP 5.3+ and PHP modules : PostgreSQL module, Net/IPv4 package.
 Please
