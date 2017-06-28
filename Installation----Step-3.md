@@ -19,3 +19,25 @@ Or alternatively you can do this from psql client as postgres superuser:
     CREATE USER ngnms CREATEDB;
 
 Do not create a new database just yet. We provide a script, which will help you with this and related tasks.
+
+Verify your work by troubleshooting DB connections:
+
+A) - test if firewall is open with telnet
+
+    [root@host]# telnet localhost 5432
+    Trying ::1...
+    Connected to localhost.
+    Escape character is '^]'.
+
+....hit Enter once or twice, the caret should move to another line if connection successful...
+
+`Connection closed by foreign host.`
+
+B) - test authentication with postgresql client used in your setup. 
+This is an example when authentication is configured incorrectly. 
+
+    [user@host]$ psql --host localhost --port 5432 --user ngnms --password {your password here} -d ngnms
+    Password for user ngnms:
+    psql: FATAL:  Ident authentication failed for user "ngnms"
+
+In this case go back to Installation Step 2 for DB configuration and tuning.
