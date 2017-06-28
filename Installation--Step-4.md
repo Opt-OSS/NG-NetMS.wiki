@@ -15,6 +15,7 @@ We leave the final choice to you, of course.
 Follow one of the links below for installation instructions of your choice:
 
 [Real or Virtual Server Install](https://github.com/opt-oss/NG-NetMS/wiki/Server-install)
+
 [Docker Installation](https://github.com/opt-oss/NG-NetMS/wiki/Docker-Installation)
 
 
