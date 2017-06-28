@@ -35,3 +35,5 @@ P.S. We remain committed to support you via Wiki and Issues sections of this sit
 [Installation - Step 2](https://github.com/opt-oss/NG-NetMS/wiki/Installation----Step-2)
 
 [Installation - Step 3](https://github.com/opt-oss/NG-NetMS/wiki/Installation----Step-3)
+
+[Installation - Step 4](https://github.com/opt-oss/NG-NetMS/wiki/Installation--Step-4)
