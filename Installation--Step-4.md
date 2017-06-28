@@ -11,3 +11,9 @@ Possible options and our recommendations are:
     --------------------------------------------------------------------------------------------------------------------
 
 We leave the final choice to you, of course. 
+
+Follow one of the links below for installation instructions of your choice:
+
+[Server Install](https://github.com/opt-oss/NG-NetMS/wiki/Server-install)
+
+
