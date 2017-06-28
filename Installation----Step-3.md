@@ -42,4 +42,4 @@ Below is an example when authentication is configured **incorrectly**.
     Password for user ngnms:
     psql: FATAL:  Ident authentication failed for user "ngnms"
 
-In this case go back to Installation Step 2 for DB configuration and tuning.
+In this case go back to Installation Step 1 for DB configuration and tuning section and make sure that METHOD is set to **password** or **md5**.
