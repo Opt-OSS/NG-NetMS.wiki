@@ -6,6 +6,7 @@ Installation steps might vary for your chosen OS or local configuration.
 
 Also, you will need PHP 5.3+ and PHP modules : PostgreSQL module, Net/IPv4 package.
 
+## Installation of NG-NetMS from source code
 Then download source code for the latest release or pre-release of NG-NetMS, 
 then compile and install it per instructions in README.md file.
 
