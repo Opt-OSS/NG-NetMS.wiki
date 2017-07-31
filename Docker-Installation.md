@@ -12,4 +12,7 @@ After this is done, check your work by verifying installations:
     docker --version
     docker-compose --version
 
+
+## You may find NG-NetMS Docker files at https://hub.docker.com/u/optnet/
+
 Download and install NG-NetMS containers by running this command:
