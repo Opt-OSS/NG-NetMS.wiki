@@ -6,4 +6,4 @@ Installation steps might vary for your chosen OS or local configuration.
 
 Also, you will need PHP 5.3+ and PHP modules : PostgreSQL module, Net/IPv4 package.
 
-Then download source code, compile and install it.
+Then download source code, compile and install it per instructions in README.md file.
