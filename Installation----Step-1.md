@@ -29,6 +29,7 @@ In order to use the PostgreSQL Yum Repository repository, you must first install
 For example download the 9.5 RPM from the repository RPM listing, and install it with commands:
 
 `yum install http://yum.postgresql.org/9.5/redhat/rhel-7-x86_64/pgdg-redhat95-9.5-2.noarch.rpm`
+
 `sudo /usr/pgsql-9.5/bin/postgresql95-setup initdb`
 
 Enable PostgerSQL 9.5 and start:
